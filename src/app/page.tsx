@@ -10,6 +10,7 @@ import Portfolio from '@/components/sections/Portfolio';
 import Testimonials from '@/components/sections/Testimonials';
 import FAQ from '@/components/sections/FAQ';
 import Contact from '@/components/sections/Contact';
+
 export default function Home() {
   return (
     <main className='bg-black text-white min-h-screen overflow-x-hidden'>

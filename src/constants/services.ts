@@ -1,4 +1,3 @@
-constant / services.ts;
 import {
   Monitor,
   Smartphone,
@@ -10,6 +9,7 @@ import {
   Sparkles,
   Headphones,
 } from 'lucide-react';
+
 const services = [
   {
     icon: Monitor,

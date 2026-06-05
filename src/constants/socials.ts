@@ -4,6 +4,7 @@ import {
   FaLinkedinIn,
   FaTiktok,
 } from 'react-icons/fa';
+
 const socials = [
   {
     href: '#',
